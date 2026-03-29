@@ -22,9 +22,9 @@ Fresh graduate in **Logistics & Supply Chain Management** and data-driven Wareho
 
 | Project | Description | Tools |
 |---|---|---|
-| 🏭 [**Warehouse Operations Performance Dashboard**](https://github.com/h8ngquan-sca/warehouse-operations-performance-dashboard) | E-commerce fulfillment center performance dashboard analyzing 570K+ orders from 2025 | `Excel` |
-| 📊 [**Inventory Management Overview**](https://github.com/h8ngquan-sca/inventory-management-overview) | ABC-XYZ classification, EOQ modeling, Safety Stock & ROP determination for multi-category SKUs | `Excel` `PowerBI` |
-| 📈 [**Warehouse Analytics**](https://github.com/h8ngquan-sca/warehouse-analytics) | Outbound operational performance analysis of an E-commerce FC throughout the full year of 2025 | `Python` |
+| [**Warehouse Operations Performance Dashboard**](https://github.com/h8ngquan-sca/warehouse-operations-performance-dashboard) | E-commerce fulfillment center performance dashboard analyzing 570K+ orders from 2025 | `Excel` |
+| [**Inventory Management Overview**](https://github.com/h8ngquan-sca/inventory-management-overview) | ABC-XYZ classification, EOQ modeling, Safety Stock & ROP determination for multi-category SKUs | `Excel` `PowerBI` |
+| [**Warehouse Analytics**](https://github.com/h8ngquan-sca/warehouse-analytics) | Outbound operational performance analysis of an E-commerce FC throughout the full year of 2025 | `Python` |
 
 ---
 
